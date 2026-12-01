@@ -16,7 +16,7 @@
     "radius": 14,
     "heroFill": "#CBF6B0"
   },
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "retainer": {
     "label": "Design capaciteit",
     "start": "2026-10-19",
@@ -167,6 +167,22 @@
       "fp": "ae94c5a9aef75405",
       "project": "anti-black-friday-opteller",
       "hours": 2
+    },
+    {
+      "id": "e13",
+      "date": "2026-11-20",
+      "project": "anti-black-friday-opteller",
+      "hours": 2,
+      "note": "Nieuwe opbouw volgens design Bastiaan in 4:5 en 9:16",
+      "fp": "40c6ccc3fcdd925b"
+    },
+    {
+      "id": "e14",
+      "date": "2026-12-01",
+      "project": "anti-black-friday-opteller",
+      "hours": 1,
+      "note": "Definitief aantal verwerkt en video's opnieuw gerenderd",
+      "fp": "5283dfbc1e7b3cea"
     }
   ],
   "brandedLogin": true
