@@ -16,7 +16,7 @@
     "radius": 14,
     "heroFill": "#CBF6B0"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "retainer": {
     "label": "Design capaciteit",
     "start": "2026-10-19",
@@ -183,6 +183,14 @@
       "hours": 1,
       "note": "Definitief aantal verwerkt en video's opnieuw gerenderd",
       "fp": "5283dfbc1e7b3cea"
+    },
+    {
+      "id": "e15",
+      "date": "2026-12-02",
+      "kind": "cost",
+      "amount": 2750,
+      "note": "Kerst DO-layer: 114 statics en 12 animaties",
+      "fp": "fa931a05d86e8d51"
     }
   ],
   "brandedLogin": true
