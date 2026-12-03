@@ -74,6 +74,11 @@
       "id": "kerst-do-layer",
       "name": "Kerst DO-layer",
       "status": "Opgeleverd"
+    },
+    {
+      "id": "bedankkaartje-klantpanel",
+      "name": "Bedankkaartje klantpanel",
+      "status": "Opgeleverd"
     }
   ],
   "entries": [
@@ -197,6 +202,14 @@
       "note": "Vaste prijs: 114 statics en 12 animaties",
       "fp": "fa931a05d86e8d51",
       "project": "kerst-do-layer"
+    },
+    {
+      "id": "e16",
+      "date": "2026-11-26",
+      "project": "bedankkaartje-klantpanel",
+      "hours": 2,
+      "note": "Ontwerp bedankkaartje in twee versies en definitief bestand",
+      "fp": "1825dab0f635ee09"
     }
   ],
   "brandedLogin": true
