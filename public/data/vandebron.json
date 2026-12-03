@@ -16,7 +16,7 @@
     "radius": 14,
     "heroFill": "#CBF6B0"
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "retainer": {
     "label": "Design capaciteit",
     "start": "2026-10-19",
@@ -68,6 +68,11 @@
     {
       "id": "anti-black-friday-opteller",
       "name": "Anti-Black Friday opteller",
+      "status": "Opgeleverd"
+    },
+    {
+      "id": "kerst-do-layer",
+      "name": "Kerst DO-layer",
       "status": "Opgeleverd"
     }
   ],
@@ -189,8 +194,9 @@
       "date": "2026-12-02",
       "kind": "cost",
       "amount": 2750,
-      "note": "Kerst DO-layer: 114 statics en 12 animaties",
-      "fp": "fa931a05d86e8d51"
+      "note": "Vaste prijs: 114 statics en 12 animaties",
+      "fp": "fa931a05d86e8d51",
+      "project": "kerst-do-layer"
     }
   ],
   "brandedLogin": true
